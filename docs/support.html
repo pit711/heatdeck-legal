@@ -1,0 +1,61 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HeatDeck – Support</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e6e6e6;background:#111}}
+h1{font-size:1.7em}h2{font-size:1.15em;margin-top:1.8em}a{color:#0a84ff}
+.muted{color:#8a8a8e}hr{border:none;border-top:1px solid #8883;margin:2.5em 0}
+code{background:#8882;padding:1px 5px;border-radius:4px}
+</style></head><body>
+<h1>HeatDeck – Support</h1>
+<p>HeatDeck zeigt die Werte deiner Wärmepumpe (Siemens-Climatix-Steuerung, z. B. Vitocal 250-A Pro)
+live auf iPhone und iPad – lokal über Modbus/TCP, ohne Cloud, nur lesend.</p>
+<h2>Voraussetzungen</h2>
+<ul>
+<li>iPhone/iPad im <strong>gleichen Netzwerk</strong> wie die Wärmepumpe (oder per VPN ins Heimnetz).</li>
+<li><strong>Modbus/TCP</strong> an der Wärmepumpe aktiviert (Port 502). Bei Climatix am Bedienteil:
+Hauptmenü → Einstellungen → Netzwerk → Erweiterung Gebäudeleittechnik.</li>
+</ul>
+<h2>Erste Schritte</h2>
+<ol>
+<li>App öffnen, Hinweis bestätigen.</li>
+<li>HeatDeck durchsucht automatisch das Netzwerk und findet die Wärmepumpe. Tippe sie an,
+vergib einen Namen – fertig.</li>
+<li>Findet die Suche nichts, kannst du die IP-Adresse manuell eingeben.</li>
+</ol>
+<h2>Häufige Fragen</h2>
+<p><strong>Es wird keine Wärmepumpe gefunden.</strong> Prüfe, ob Modbus/TCP an der Anlage aktiviert
+ist und ob dein Gerät im selben Netzwerk hängt. Notfalls IP-Adresse manuell eingeben.</p>
+<p><strong>„Gerät antwortet nicht / lehnt Verbindung ab".</strong> Die Climatix-Steuerung erlaubt nur
+<em>eine</em> Modbus-Verbindung gleichzeitig. Läuft parallel ein anderes Dashboard/Home-Assistant
+auf dieselbe Anlage, belegt es die Verbindung – dieses kurz beenden.</p>
+<p><strong>Verändert die App etwas an der Heizung?</strong> Nein. HeatDeck liest ausschließlich und
+sendet keine Befehle.</p>
+<p><strong>Manche Werte sind 0 (z. B. Verdichterfrequenz, Energiezähler).</strong> Diese Register
+werden von der Firmware der Anlage nicht über Modbus befüllt – das ist kein Fehler der App.</p>
+<h2>Kontakt</h2>
+<p>Fragen, Wünsche oder ein Fehler? <a href="mailto:app@holzhauser.net">app@holzhauser.net</a></p>
+<hr>
+<h1>HeatDeck – Support (English)</h1>
+<p>HeatDeck shows your heat pump's values (Siemens Climatix controller) live on iPhone and iPad –
+locally over Modbus/TCP, no cloud, read-only.</p>
+<h2>Requirements</h2>
+<ul>
+<li>iPhone/iPad on the <strong>same network</strong> as the heat pump (or via VPN into your home network).</li>
+<li><strong>Modbus/TCP</strong> enabled on the heat pump (port 502).</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>No heat pump is found.</strong> Make sure Modbus/TCP is enabled and your device is on the
+same network. Otherwise enter the IP address manually.</p>
+<p><strong>"Device not responding / connection refused".</strong> The Climatix controller allows only
+<em>one</em> Modbus connection at a time. Stop any other dashboard/Home Assistant using the same unit.</p>
+<p><strong>Does the app change anything?</strong> No. HeatDeck is strictly read-only.</p>
+<h2>Contact</h2>
+<p><a href="mailto:app@holzhauser.net">app@holzhauser.net</a></p>
+<hr>
+<p class="muted">„Viessmann"®, „Vitocal"®, „Siemens" und „Climatix" sind Marken ihrer jeweiligen Inhaber.
+HeatDeck ist ein unabhängiges, inoffizielles Projekt und steht in keiner Verbindung zu diesen
+Unternehmen.</p>
+</body></html>
